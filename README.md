@@ -1,6 +1,6 @@
 # k1roshio/octane-driver-rearm
 
-Laravel Octane driver for **[Rearm](https://github.com/k1roshio/rearm-php)** — a Rust application server for Laravel 12 / PHP 8.5+.
+Laravel Octane driver for **[Rearm](https://github.com/k1roshio/rearm-php)** — a Rust application server for Laravel 12+ / PHP 8.5+.
 
 Packagist name: **`k1roshio/octane-driver-rearm`**  
 GitHub (this repo): **[k1roshio/octane-driver-rearm](https://github.com/k1roshio/octane-driver-rearm)**  
